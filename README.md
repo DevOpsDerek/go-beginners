@@ -155,3 +155,7 @@ By the end of this course, you should be able to:
 - use slices, maps, and structs effectively
 - test Go code with the standard library
 - understand how Go encourages simple, explicit error handling
+
+## Licence
+
+[MIT](LICENSE). Use it, change it and share it.
